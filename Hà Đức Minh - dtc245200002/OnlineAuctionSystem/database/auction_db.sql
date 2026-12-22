@@ -58,3 +58,9 @@ INSERT INTO auctions (product_name, description, start_price, current_price, min
 VALUES
 ('MacBook Pro M3 14 inch', 'Hàng chính hãng VN/A, nguyên seal', 25000000, 25000000, 500000, NOW(), DATE_ADD(NOW(), INTERVAL 2 HOUR), 'OPEN'),
 ('Đồng hồ Seiko 5 Sports', 'Mặt xanh dương, bản dây thép không gỉ', 3500000, 3500000, 100000, NOW(), DATE_ADD(NOW(), INTERVAL 1 HOUR), 'OPEN');
+
+-- Xem dữ liệu các bảng (kết quả hiển thị ngay khi Execute)
+SELECT id, username, full_name, role, is_active, created_at FROM users;
+SELECT * FROM auctions;
+SELECT * FROM bids;
+SELECT * FROM audit_logs;
